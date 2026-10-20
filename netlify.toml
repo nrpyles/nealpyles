@@ -26,3 +26,17 @@
   to = "/dscr/:splat"
   status = 301
   force = true
+
+# Personal shortcut to the reviewed CRM branch. Authentication stays in the CRM.
+# Temporary redirect so the destination can change after the production release.
+[[redirects]]
+  from = "/prospectbot"
+  to = "https://prospect-bot-git-codex-private-crm-build-neal-pyles.vercel.app/app"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/prospectbot/"
+  to = "https://prospect-bot-git-codex-private-crm-build-neal-pyles.vercel.app/app"
+  status = 302
+  force = true
