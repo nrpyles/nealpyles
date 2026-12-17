@@ -3,3 +3,6 @@ Allow: /
 
 Sitemap: https://nealpyles.com/sitemap.xml
 Sitemap: https://nealpyles.com/sitemap-pages.xml
+
+# AI agent guide
+# llms.txt: https://nealpyles.com/llms.txt

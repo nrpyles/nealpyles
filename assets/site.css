@@ -224,3 +224,7 @@ button,a,summary{touch-action:manipulation}
 .city-directory a[hidden]{display:none}
 @media(max-width:900px){.home-advisor-grid,.program-details-grid{grid-template-columns:1fr;gap:28px}.city-directory{grid-template-columns:repeat(3,minmax(0,1fr))}.program-goals{grid-template-columns:1fr}}
 @media(max-width:600px){.home-page .home-program-grid{grid-template-columns:1fr}.home-program-grid>a{padding:20px 0;min-height:90px}.home-program-grid h3{font-size:28px}.home-client-proof,.program-prep{padding:24px}.home-client-proof blockquote{font-size:19px}.city-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.city-directory a{padding:12px;font-size:15px}.program-hero h1{font-size:clamp(44px,11vw,62px)}}
+
+/* CLS stability: reserve scrollbar space, keep images from shifting layout */
+html{scrollbar-gutter:stable}
+img{max-width:100%;height:auto}
