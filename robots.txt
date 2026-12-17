@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://nealpyles.com/sitemap.xml
 Sitemap: https://nealpyles.com/sitemap-pages.xml
