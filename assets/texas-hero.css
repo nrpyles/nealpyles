@@ -347,3 +347,11 @@ body{font-family:'Inter',sans-serif;font-size:18px;font-weight:500;line-height:1
 .rate-local-link a{color:var(--site-coral);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.site-brand img,.texas-brand .brand-logo img{width:min(220px,58vw)}}
 @media(max-width:420px){.site-brand img,.texas-brand .brand-logo img{width:min(185px,54vw)}}
+
+/* Hero without Texas map panel (Dec 18, 2026): full-width copy */
+.texas-main{grid-template-columns:1fr;max-width:1020px;padding:44px 0 56px}
+.texas-copy{max-width:920px}
+.texas-copy h1{max-width:900px}
+.texas-intro{max-width:720px}
+.hero-proof,.hero-recognition{max-width:880px}
+@media(max-width:639px){.texas-main{padding:22px 0 36px}}
