@@ -338,3 +338,12 @@ body{font-family:'Inter',sans-serif;font-size:18px;font-weight:500;line-height:1
 .texas-copy h1{font-size:clamp(64px,5.3vw,84px)}
 @media(max-width:1100px){.texas-copy h1{font-size:clamp(58px,8vw,80px)}}
 @media(max-width:639px){.texas-copy h1{font-size:clamp(38px,11.4vw,54px)}}
+
+/* Home Loans by Neal header logo (Dec 18, 2026) */
+.site-brand>span,.texas-brand>span:not(.brand-logo){display:none}
+.site-brand img,.texas-brand .brand-logo img{content:url('/assets/home-loans-by-neal-logo.svg');width:min(300px,32vw);height:auto;aspect-ratio:840/218;object-fit:contain;background:transparent;padding:0;border-radius:8px}
+.texas-brand .brand-logo{background:transparent;padding:0;border-radius:8px}
+.rate-local-link{margin-top:14px;color:var(--site-cream)}
+.rate-local-link a{color:var(--site-coral);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.site-brand img,.texas-brand .brand-logo img{width:min(220px,58vw)}}
+@media(max-width:420px){.site-brand img,.texas-brand .brand-logo img{width:min(185px,54vw)}}
