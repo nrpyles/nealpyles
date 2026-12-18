@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>AI for Loan Officers Who Don't Have Time for AI | Neal Pyles</title>
+<meta name="description" content="A free step by step AI guide for loan officers and realtors: pick your tool, copy and paste prompts, speed to lead, follow up, content, and CRM setup. By Neal Pyles."/>
+<link rel="canonical" href="https://nealpyles.com/ai-guide/"/>
+<meta property="og:title" content="AI for Loan Officers Who Don't Have Time for AI | Neal Pyles"/>
+<meta property="og:description" content="A free step by step AI guide for loan officers and realtors: pick your tool, copy and paste prompts, speed to lead, follow up, content, and CRM setup. By Neal Pyles."/>
+<meta property="og:type" content="article"/>
+<meta property="og:image" content="https://nealpyles.com/og.jpg"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:url" content="https://nealpyles.com/ai-guide/"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:image" content="https://nealpyles.com/og.jpg"/><link rel="icon" href="/favicon.ico" sizes="48x48"/><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"/><link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-condensed-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.guide-hero .lead{max-width:62ch}
+.guide-hero .trust strong{font-size:30px}
+section .lead{margin-top:18px}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.roadmap .card h3{font-size:22px}
+a.card{display:block}
+.table-wrap{overflow-x:auto;margin:28px 0 12px;border:1px solid var(--site-line);border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:640px;background:#101e33}
+th,td{text-align:left;padding:16px 18px;border-bottom:1px solid var(--site-line);vertical-align:top;font-size:16px;line-height:1.55;color:var(--site-muted)}
+th{font:700 13px/1.4 Inter,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--site-coral);background:#142235}
+td strong{color:var(--site-cream)}
+td span{font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+tr:last-child td{border-bottom:0}
+.fine,.disclosure{font-size:14px;line-height:1.65;color:var(--site-muted);max-width:78ch;margin:14px 0}
+.disclosure strong{color:var(--site-cream)}
+.callout{border:1px solid var(--site-line);border-left:4px solid var(--site-coral);border-radius:10px;background:#142235;padding:22px 24px;margin:26px 0}
+.callout.do{border-left-color:#f5ead3;background:#0f1c30}
+.callout p{margin:0;color:var(--site-muted);font-size:16px;line-height:1.65;max-width:78ch}
+.callout .callout-title{font:800 22px/1.1 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;color:var(--site-cream);margin-bottom:8px}
+.callout a.inline-link{color:var(--site-coral);font-weight:700;text-decoration:underline}
+.steps{margin:26px 0;padding-left:26px;color:var(--site-muted);font-size:17px;line-height:1.7}
+.steps li{margin:10px 0;padding-left:6px}
+.steps strong{color:var(--site-cream)}
+.subhead{font:800 clamp(28px,4vw,40px)/1.05 'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;margin:44px 0 8px;color:var(--site-cream)}
+.prompt{border:1px solid var(--site-line);border-radius:12px;background:#0f1c30;margin:22px 0;overflow:hidden}
+.prompt-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;background:#142235;border-bottom:1px solid var(--site-line)}
+.prompt-head span{font:700 13px/1.4 Inter,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--site-coral)}
+.copy-btn{border:1px solid #8c96a2;border-radius:6px;background:transparent;color:var(--site-cream);font:700 14px Inter,sans-serif;padding:9px 16px;min-height:40px;cursor:pointer;flex:none}
+.copy-btn:hover,.copy-btn.copied{border-color:var(--site-coral);color:var(--site-coral)}
+.prompt pre{margin:0;padding:20px;white-space:pre-wrap;word-break:break-word;font:500 15px/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--site-cream)}
+.stages{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+.stage{border:1px solid var(--site-line);border-radius:999px;background:#142235;padding:10px 16px;font:700 14px Inter,sans-serif;color:var(--site-cream)}
+.signup-grid{align-items:stretch}
+.signup-card{border-color:var(--site-coral)}
+.signup-cta{margin-top:22px}
+.annual{margin-top:14px;font-size:14px}
+.annual a{color:var(--site-coral);text-decoration:underline}
+.check{display:inline-flex;gap:8px;align-items:center;color:var(--site-cream);font-weight:700;white-space:nowrap}
+.check input{width:20px;height:20px;accent-color:#c64536}
+@media(max-width:860px){.grid.two{grid-template-columns:1fr}table{min-width:560px}th,td{padding:13px 14px;font-size:15px}.prompt pre{font-size:14px;padding:16px}}
+</style>
+<script src="/assets/site.js" defer></script>
+</head>
+<body class="site-page">
+<header class="site-header"><a class="site-brand" href="/" aria-label="Funded By Pyles home"><img src="/assets/texas-home-logo.png" width="58" height="50" alt="Funded By Pyles Texas home loan logo"><span>FUNDED BY <b>PYLES</b></span></a><button class="site-menu-button" type="button" aria-expanded="false" aria-controls="site-navigation">Menu</button><nav id="site-navigation" aria-label="Main navigation"><a href="/programs/">Loan programs</a><a href="/compare/">Compare loans</a><a href="/rates/">Rate watch</a><a href="/experience/">Meet Neal</a><a href="#quick-intake">Get in touch</a><a class="site-apply" href="https://nealpyles.my1003app.com/1929617/register" target="_blank" rel="noopener">Apply now</a></nav></header>
+<main>
+<header class="hero guide-hero"><div class="wrap">
+<div class="eyebrow">Free guide for loan officers and realtors</div>
+<h1>AI for loan officers who don't have <em>time for AI</em></h1>
+<p class="lead">Follow up faster, post consistently, and stop losing leads. Step by step, copy and paste, no tech skills needed.</p>
+<div class="cta-row"><a class="btn btn-primary" href="#start">Start the guide</a><a class="btn btn-ghost" href="#tools">See the tools</a></div>
+<div class="trust"><div><strong>7</strong>Modules</div><div><strong>28</strong>Copy and paste prompts</div><div><strong>1</strong>Tool to start</div><div><strong>7 days</strong>Starter plan</div></div>
+<p class="fine">By Neal Pyles, DFW Senior Mortgage Loan Officer, Lone Star Financing, NMLS #1929617.</p>
+</div></header>
+
+<section id="start"><div class="wrap">
+<p class="snum">Start here</p>
+<h2>You don't need to learn <em>everything</em></h2>
+<p class="lead">One tool, one module, one small win at a time. Copy each prompt exactly, then replace the brackets, like [city] and [first name], with your facts. Finish the DO THIS NOW box before you move on.</p>
+<div class="grid roadmap">
+  <a class="card" href="#pick"><h3>1. Pick your AI tool</h3><p>20 minutes. One free account, picked for a reason.</p></a>
+  <a class="card" href="#tools"><h3>2. Start here: the tools</h3><p>The signup stack, front and back.</p></a>
+  <a class="card" href="#talk"><h3>3. Talk to AI</h3><p>25 minutes. A master prompt in your voice.</p></a>
+  <a class="card" href="#speed"><h3>4. Speed to lead</h3><p>30 minutes. First email, text, and voicemail ready.</p></a>
+  <a class="card" href="#followup"><h3>5. Follow up</h3><p>40 minutes. Pipeline stages and 7 touches in 14 days.</p></a>
+  <a class="card" href="#content"><h3>6. Content in 1 hour</h3><p>Weekly. Three posts scheduled from one idea.</p></a>
+  <a class="card" href="#explain"><h3>7. Explain loans</h3><p>30 minutes. Templates borrowers actually understand.</p></a>
+  <a class="card" href="#crm"><h3>8. Let a CRM remember</h3><p>45 minutes to plan your first setup week.</p></a>
+  <a class="card" href="#plan"><h3>9. 7 day starter plan</h3><p>One small win a day, in order.</p></a>
+</div>
+<div class="callout watch"><p class="callout-title">Watch out: borrower privacy</p><p>Never paste these into a public AI tool or a marketing CRM: Social Security numbers, account numbers, tax returns, pay stubs, bank statements, full loan files, or ID documents. Remove names and identifiers first. When in doubt, don't paste it.</p></div>
+<div class="grid two">
+  <div class="card"><h3>Verify everything</h3><p>Rates, guidelines, payments, and deadlines are your job, not AI's.</p></div>
+  <div class="card"><h3>Fair lending and TCPA still apply</h3><p>Get consent for texts and honor every opt out.</p></div>
+  <div class="card"><h3>Follow your company policy</h3><p>Company AI rules and your NMLS advertising rules come first.</p></div>
+  <div class="card"><h3>A CRM isn't your LOS</h3><p>A marketing CRM doesn't replace your origination system or your secure document portal.</p></div>
+</div>
+<p class="disclosure"><strong>Affiliate disclosure:</strong> Some tool links in this guide are affiliate links. If you sign up through one, I may earn a commission at no extra cost to you. ChatGPT, Claude, Gemini, and Perplexity don't pay me anything. I recommend them because they work. I only recommend tools I'd use in a real mortgage business.</p>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Make a notes doc called AI Prompts. You'll save every prompt that works there.</p></div>
+</div></section>
+<section id="pick"><div class="wrap">
+<p class="snum">Module 1 · 20 minutes</p>
+<h2>Pick your <em>AI tool</em></h2>
+<p class="lead">There isn't a best tool. There's a best tool for the job you hate most. Hate writing? Claude. Want voice, images, and everything in one place? ChatGPT. Live in Gmail and Docs? Gemini. Need research with sources? Add free Perplexity beside your main tool.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Tool</th><th>Best at</th><th>Watch out for</th><th>Cost*</th></tr></thead>
+<tbody><tr><td><strong>ChatGPT<br><span>OpenAI</span></strong></td><td>Best all rounder for beginners. Brainstorming, content ideas, voice, images, everyday questions.</td><td>Can sound generic. Verify facts and numbers.</td><td>Free tier. Plus around $20/mo</td></tr><tr><td><strong>Claude<br><span>Anthropic</span></strong></td><td>Writing that sounds human. Long emails, rewriting in your voice, long documents.</td><td>Fewer extras than ChatGPT. Still verify.</td><td>Free tier. Pro around $20/mo</td></tr><tr><td><strong>Gemini<br><span>Google</span></strong></td><td>Gmail, Docs, and Drive users. Research and summarizing.</td><td>Answers can be hit or miss. Check sources.</td><td>Free tier. Paid around $20/mo</td></tr><tr><td><strong>Perplexity</strong></td><td>Research with sources, local market news, fact checking.</td><td>A research tool, not your main writing assistant.</td><td>Free tier. Pro around $20/mo</td></tr><tr><td><strong>Copilot<br><span>Microsoft</span></strong></td><td>Companies that run on Outlook, Word, and Excel.</td><td>Only worth it inside Microsoft 365. Check company policy.</td><td>Depends on your plan</td></tr></tbody></table></div>
+<p class="fine">*Around these amounts at the time of writing. Check current pricing. Every tool here can be confidently wrong, so treat AI like a fast assistant, not an underwriter.</p>
+<div class="callout pick"><p class="callout-title">Neal's pick</p><p>Start with ONE, free. Claude if writing is your pain, ChatGPT if you want one tool for everything, Perplexity free for research. Don't buy all five. Use the free tier for a week and upgrade only when you keep hitting limits. No link in this module pays me.</p></div>
+<ol class="steps">
+<li>Create your free account, bookmark it, and add the app.</li>
+<li>Turn on two factor authentication.</li>
+<li>Check your company's AI policy first.</li>
+<li>Run the prompt below today.</li>
+</ol>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · First test</span><button type="button" class="copy-btn" data-copy="prompt-1">Copy</button></div><pre id="prompt-1">I&#x27;m a mortgage loan officer in [city]. Write a friendly 75 word email to a first time buyer named [first name] who asked what happens after preapproval. Plain language, no jargon, one clear next step. Don&#x27;t invent rates or guidelines.</pre></div>
+</div></section>
+<section id="tools"><div class="wrap">
+<p class="snum">Start here: the tools</p>
+<h2>Set these up <em>first</em></h2>
+<p class="lead">Then the rest of the guide plugs right in. You only need the first one to start. The other two can wait until you're ready.</p>
+
+<div class="grid signup-grid">
+  <div class="card signup-card">
+    <p class="eyebrow">Start here</p>
+    <h3>1. GoHighLevel</h3>
+    <p>Your CRM and follow up system. Pipeline, new lead alerts, booking, reminders, and follow up in one place, so nothing lives in your head. The starter plan is enough for a solo loan officer, and there's a 14 day trial. Don't let anyone upsell you before you've sent your first campaign.</p>
+    <p class="signup-cta"><a class="btn btn-primary" href="https://www.gohighlevel.com/?fp_ref=neal-ad276c" target="_blank" rel="sponsored noopener">Start your free trial</a></p>
+    <p class="annual"><a href="https://gohighlevel.com/annual?fp_ref=neal-ad276c" target="_blank" rel="sponsored noopener">Prefer annual billing? Use this link instead.</a></p>
+  </div>
+  <div class="card">
+    <p class="eyebrow">Add later</p>
+    <h3>2. Homebot</h3>
+    <p>Past client home value and equity updates on autopilot, so you're the call they make when they're ready to move or refinance. Add it once your CRM is running.</p>
+  </div>
+  <div class="card">
+    <p class="eyebrow">Add later</p>
+    <h3>3. Manychat</h3>
+    <p>Instagram comment to DM automation. Someone comments GUIDE on your post and Manychat sends the link automatically. That's how guides like this one get delivered.</p>
+  </div>
+</div>
+<p class="disclosure">Some links above are affiliate links. I may earn a commission at no extra cost to you. AI tools like ChatGPT and Claude pay me nothing, I recommend them because they work.</p>
+<div class="callout do"><p class="callout-title">Not ready yet?</p><p>Skip this section, do the guide, and come back at the end. The same tools are waiting in the last section. No pressure, and nothing in the next modules requires buying anything today.</p></div>
+</div></section>
+<section id="talk"><div class="wrap">
+<p class="snum">Module 2 · 25 minutes</p>
+<h2>Talk to AI so it <em>actually helps</em></h2>
+<p class="lead">Bad answers come from vague instructions. "Write an email about buying a house" gets you a brochure. Use these five parts every time.</p>
+<ol class="steps">
+<li><strong>Role:</strong> "You're helping a mortgage loan officer…"</li>
+<li><strong>Task:</strong> "Write a follow up email…"</li>
+<li><strong>Facts:</strong> "Buyer in [city], [loan type], wants [goal]…"</li>
+<li><strong>Tone:</strong> "Friendly, direct, contractions, no sales pitch…"</li>
+<li><strong>Format:</strong> "Under 100 words, short paragraphs, one next step."</li>
+</ol>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Master template</span><button type="button" class="copy-btn" data-copy="prompt-2">Copy</button></div><pre id="prompt-2">You&#x27;re helping me, a mortgage loan officer in [city]. Write a [email / text / post] for [audience] about [topic]. Facts you can use: [paste checked facts]. Tone: friendly, direct, contractions, plain language, no hype. Format: [word limit], short paragraphs, one clear next step. Don&#x27;t invent rates, guidelines, deadlines, or numbers. If something is missing, ask me instead of guessing.</pre></div>
+<div class="grid two">
+<div class="card"><h3>Fix a bad answer</h3><p>Too long? "Cut that in half, keep the next step." Too stiff? "Rewrite it like I'd say it to a friend." Too generic? "Give me 3 versions with different opening lines." Too salesy? "Remove the pitch, make it helpful first."</p></div>
+<div class="card"><h3>Teach it to sound like you</h3><p>Pick 2 or 3 emails or posts that sound like you on a good day. Remove every name and private fact, then paste them with the voice trainer prompt and save the style summary in your AI Prompts doc.</p></div>
+</div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Voice trainer</span><button type="button" class="copy-btn" data-copy="prompt-3">Copy</button></div><pre id="prompt-3">Here are examples of my writing with names removed: [paste examples]. Describe my voice in 5 bullet points: sentence length, tone, words I use, words I avoid, and how I end messages. Then write a short reusable instruction I can paste at the start of future prompts so you write like me.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Rewrite in my voice</span><button type="button" class="copy-btn" data-copy="prompt-4">Copy</button></div><pre id="prompt-4">Rewrite this in my voice using the style instruction above: [paste draft]. Keep every fact the same. Don&#x27;t add rates, guidelines, or promises. Make it shorter if you can.</pre></div>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Run the voice trainer and save the style instruction. You'll paste it into prompts all through this guide.</p></div>
+</div></section>
+<section id="speed"><div class="wrap">
+<p class="snum">Module 3 · 30 minutes</p>
+<h2>Speed to <em>lead</em></h2>
+<p class="lead">When someone raises their hand, they're thinking about buying right now. Reply while it's fresh, use their name and what they asked about, ask one easy question, and offer two call times. Automation stops the second they reply or opt out, no exceptions. Skip the "you're preapproved" opener unless it's actually true.</p>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · First email</span><button type="button" class="copy-btn" data-copy="prompt-5">Copy</button></div><pre id="prompt-5">Write a first email under 110 words to [first name], who asked about [topic] in [city]. I&#x27;m [your name], a loan officer with [company]. Friendly and direct, contractions, short paragraphs. Answer their question in plain language using only these facts: [checked facts]. Ask one easy question, then offer a 10 minute call at [time option 1] or [time option 2]. No hype, no rate promises.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · First text</span><button type="button" class="copy-btn" data-copy="prompt-6">Copy</button></div><pre id="prompt-6">Write a first text under 45 words to [first name], who asked about [topic]. I&#x27;m [your name] with [company]. Sound human, ask one easy question, and offer a quick call. Only use this if they gave consent to text. Include a simple opt out line if my company requires one: [opt out wording].</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Local answer</span><button type="button" class="copy-btn" data-copy="prompt-7">Copy</button></div><pre id="prompt-7">I&#x27;m answering a lead in [city] who asked: [their question]. Draft a helpful reply in plain language using only these verified facts: [facts]. Under 100 words. End with one question that keeps the conversation going. Don&#x27;t invent market stats.</pre></div>
+<h3 class="subhead">They didn't answer. Now what?</h3>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Voicemail script</span><button type="button" class="copy-btn" data-copy="prompt-8">Copy</button></div><pre id="prompt-8">Write a 25 second voicemail script. I&#x27;m [your name] with [company], returning [first name]&#x27;s inquiry about [topic] in [city]. Friendly, no pressure, one reason to call back, and my number said slowly twice: [phone number].</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Second touch</span><button type="button" class="copy-btn" data-copy="prompt-9">Copy</button></div><pre id="prompt-9">Write a short second touch message to [first name], who asked about [topic] yesterday and hasn&#x27;t replied. Under 60 words. Add one helpful fact: [checked fact]. No guilt trip, no “just checking in.” End with an easy yes or no question.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Breakup message</span><button type="button" class="copy-btn" data-copy="prompt-10">Copy</button></div><pre id="prompt-10">Write a kind final message to [first name] after several no replies about [topic]. Under 50 words. Close the loop, leave the door open, and make it easy to restart later. No pressure and no guilt.</pre></div>
+<div class="callout pick"><p class="callout-title">Neal's pick</p><p>Save the versions that get replies. Your best prompt is the one real people answered, not the one that sounds impressive. Before you send, check the name and topic are right, every fact is checked, consent and opt out rules are followed, and it sounds like you read out loud.</p></div>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Generate the first email, text, and voicemail, edit them into your voice, and save them where you can grab them in under a minute.</p></div>
+</div></section>
+<section id="followup"><div class="wrap">
+<p class="snum">Module 4 · 40 minutes</p>
+<h2>Follow up that <em>doesn't slip</em></h2>
+<p class="lead">Most follow up fails because it lives in your head. Every lead gets a stage, every stage gets a next step and a date. "Follow up sometime" isn't a plan.</p>
+<div class="stages"><span class="stage">New</span><span class="stage">Contacted</span><span class="stage">Conversation</span><span class="stage">Application</span><span class="stage">In Process</span><span class="stage">Closed</span><span class="stage">Past Client</span><span class="stage">Long Term Nurture</span></div>
+<h3 class="subhead">7 touches. 14 days.</h3>
+<div class="table-wrap"><table><thead><tr><th>Day</th><th>Channel</th><th>Purpose</th></tr></thead><tbody><tr><td><strong>Day 1</strong></td><td>Email + text*</td><td>Fast personal reply, one question</td></tr><tr><td><strong>Day 2</strong></td><td>Call</td><td>Voicemail if no answer, keep it short</td></tr><tr><td><strong>Day 4</strong></td><td>Email</td><td>One helpful fact about their goal</td></tr><tr><td><strong>Day 6</strong></td><td>Text*</td><td>Easy yes or no question</td></tr><tr><td><strong>Day 8</strong></td><td>Email</td><td>Answer the objection they probably have</td></tr><tr><td><strong>Day 11</strong></td><td>Call</td><td>Offer two call times</td></tr><tr><td><strong>Day 14</strong></td><td>Email</td><td>Kind breakup, move to long term nurture</td></tr></tbody></table></div>
+<p class="fine">*Text only with proper consent. Stop all automation on reply or opt out. Seven touches doesn't mean seven pitches, each one should help, answer, or make the next step easier.</p>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Helpful touch</span><button type="button" class="copy-btn" data-copy="prompt-11">Copy</button></div><pre id="prompt-11">Write touch [number] for [first name], who wants [goal] in [city] and last heard from me on [day]. Channel: [email / text / call script]. Under [word limit] words. Use this checked fact: [fact]. Friendly, direct, one easy question at the end. No “just checking in.”</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Past client check in</span><button type="button" class="copy-btn" data-copy="prompt-12">Copy</button></div><pre id="prompt-12">Write a warm check in under 90 words to [first name], who bought in [city] about [timeframe] ago. No pitch. Ask how the home is treating them, mention [personal detail they shared], and offer to answer questions about their loan or next move whenever it comes up. Sound like a person, not a campaign.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Realtor partner touch</span><button type="button" class="copy-btn" data-copy="prompt-13">Copy</button></div><pre id="prompt-13">Write a short partner update to [realtor name] in [city]. Share this verified local fact: [fact]. Explain in one sentence why it matters to their buyers, offer help on their next file, and end with a question. Under 100 words, no bragging.</pre></div>
+<div class="card"><h3>Your weekly 30 minute block</h3><p>Open every stage oldest first, send today's touches, move anyone who replied, set a next step and date for everyone left, check in with 5 past clients, and send something useful to 3 partners.</p></div>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Put a recurring 30 minute follow up block on your calendar. Same day, same time, every week.</p></div>
+</div></section>
+<section id="content"><div class="wrap">
+<p class="snum">Module 5 · 60 minutes weekly</p>
+<h2>Content in <em>1 hour a week</em></h2>
+<p class="lead">You don't need daily genius. You need five post types on repeat and one batching session: pick 3 ideas in 10 minutes (client questions count double), draft with AI for 30, schedule and reply for 20.</p>
+<div class="table-wrap"><table><thead><tr><th>Post type</th><th>Example</th></tr></thead><tbody><tr><td><strong>Local news</strong></td><td>What's opening, closing, or changing in [city]</td></tr><tr><td><strong>Plain language lesson</strong></td><td>One mortgage term explained like a human</td></tr><tr><td><strong>Question post</strong></td><td>Ask locals something they'll actually answer</td></tr><tr><td><strong>Behind the scenes</strong></td><td>Your real day, your real market, your real take</td></tr><tr><td><strong>Helpful checklist</strong></td><td>What buyers should do before they tour</td></tr></tbody></table></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Facebook post</span><button type="button" class="copy-btn" data-copy="prompt-14">Copy</button></div><pre id="prompt-14">Turn this idea into a Facebook post for homebuyers in [city]: [idea]. Facts I&#x27;ve verified: [facts]. Start with a strong first line, keep paragraphs short, sound like me talking to neighbors, and end with a question people can answer in one line. No rate claims.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Instagram caption</span><button type="button" class="copy-btn" data-copy="prompt-15">Copy</button></div><pre id="prompt-15">Turn this idea into an Instagram caption: [idea]. Hook in the first line, 3 short lines of value, one question at the end, and 5 local hashtags for [city]. Plain language, no hype, no invented stats.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · LinkedIn post</span><button type="button" class="copy-btn" data-copy="prompt-16">Copy</button></div><pre id="prompt-16">Turn this idea into a LinkedIn post for realtors and referral partners: [idea]. Professional but human, contractions, one clear takeaway, and a question at the end. Under 150 words. Don&#x27;t brag and don&#x27;t invent numbers.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · 30 second video script</span><button type="button" class="copy-btn" data-copy="prompt-17">Copy</button></div><pre id="prompt-17">Write a 30 second video script about [topic] for buyers in [city]. Hook in the first 3 seconds, one plain language point, one example, and end by asking viewers a question. Write it how I&#x27;d say it out loud. Facts you can use: [verified facts].</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Local news post</span><button type="button" class="copy-btn" data-copy="prompt-18">Copy</button></div><pre id="prompt-18">Write a local post about this verified news in [city]: [paste facts and source]. Big clear headline first, what happened in plain language, my honest take as a local loan officer, and a question at the end. Don&#x27;t add facts I didn&#x27;t give you.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Comment reply</span><button type="button" class="copy-btn" data-copy="prompt-19">Copy</button></div><pre id="prompt-19">Draft 3 short replies to this comment on my post: [comment]. Friendly, specific, no pitch. Each reply should keep the conversation going with a question or a helpful next step.</pre></div>
+<div class="callout watch"><p class="callout-title">Watch out</p><p>Verify local facts before posting. No rate claims without required disclosures, and check your company social policy.</p></div>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Pick one idea and generate the Facebook, Instagram, and LinkedIn versions. Schedule them before you close the tab.</p></div>
+</div></section>
+<section id="explain"><div class="wrap">
+<p class="snum">Module 6 · 30 minutes</p>
+<h2>Explain loans <em>like a human</em></h2>
+<p class="lead">Borrowers need to know what it means, what happens next, and what you need from them. AI drafts the words, you own the numbers. Verify every rate, guideline, payment, and deadline before anything goes out.</p>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Explain a loan program</span><button type="button" class="copy-btn" data-copy="prompt-20">Copy</button></div><pre id="prompt-20">Explain [loan type] to a [first time buyer / investor / veteran] in plain language. Use only these verified facts: [facts]. Cover who it fits, the main benefit, the main tradeoff, and one question they should ask me. Under 150 words, no jargon without a simple definition, no rate promises.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Document request</span><button type="button" class="copy-btn" data-copy="prompt-21">Copy</button></div><pre id="prompt-21">Write a friendly document request email to [first name]. I need: [list documents]. Explain in one line why each item matters, give the secure upload link placeholder [secure link], and set a kind deadline of [date]. Remind them never to email sensitive documents. Short paragraphs, clear checklist.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Preapproval next steps</span><button type="button" class="copy-btn" data-copy="prompt-22">Copy</button></div><pre id="prompt-22">Write a preapproval next steps email to [first name] buying in [city]. Congratulate them briefly, explain what preapproval does and doesn&#x27;t mean in plain language, list their next 3 steps, and warn them to talk to me before big purchases or job changes. Facts I&#x27;ve verified: [facts]. Under 160 words.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · What happens next</span><button type="button" class="copy-btn" data-copy="prompt-23">Copy</button></div><pre id="prompt-23">Write a “what happens next” timeline email for [first name] at the [stage] stage. Use these verified dates and steps: [dates and steps]. Plain language, who does what, what I need from them, and when they&#x27;ll hear from me next. No invented deadlines.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Realtor update</span><button type="button" class="copy-btn" data-copy="prompt-24">Copy</button></div><pre id="prompt-24">Write a short update to realtor [name] on our buyer in [city]. Current stage: [stage]. What&#x27;s done: [done]. What&#x27;s next: [next step and date]. What I need: [need]. Confident, specific, under 90 words. No borrower private details.</pre></div>
+<div class="callout pick"><p class="callout-title">Neal's pick</p><p>Send the “what happens next” email at every stage change. Silence is where borrowers start shopping you.</p></div>
+<h3 class="subhead">Kind. Clear. No sugar coating.</h3>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Tough news email</span><button type="button" class="copy-btn" data-copy="prompt-25">Copy</button></div><pre id="prompt-25">Help me write a tough news email to [first name]. The situation in plain facts: [verified facts, no identifiers]. Be kind and direct, explain what it means, give the options I&#x27;ve confirmed: [options], and end with a call offer at [times]. Don&#x27;t promise an outcome and don&#x27;t blame anyone.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Refinance check in</span><button type="button" class="copy-btn" data-copy="prompt-26">Copy</button></div><pre id="prompt-26">Write a refinance check in to [first name], who closed about [timeframe] ago in [city]. No rate claims and no savings promises. Offer a quick review of their current loan against their goals: [goal]. Under 90 words, friendly, one easy reply question.</pre></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · Rate question reply</span><button type="button" class="copy-btn" data-copy="prompt-27">Copy</button></div><pre id="prompt-27">Draft a reply to a borrower asking “what&#x27;s your rate?” Explain in plain language why the answer depends on their full picture, list the 4 facts I need to quote accurately, and offer a short call. No specific rate, no estimates presented as quotes, under 110 words.</pre></div>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Generate the “what happens next” email for a current file, verify every date, and save it as your template.</p></div>
+</div></section>
+<section id="crm"><div class="wrap">
+<p class="snum">Module 7 · 45 minutes to plan</p>
+<h2>Let a CRM do the <em>remembering</em></h2>
+<p class="lead">Your inbox wasn't built for follow up. Neither was a spreadsheet you open twice a month. Your CRM must have pipeline stages from Module 4, new lead alerts to your phone, tasks with due dates, email and text follow up with consent and opt outs, calendar booking with reminders, and automation that stops when someone replies.</p>
+<div class="callout pick"><p class="callout-title">Neal's pick</p><p>GoHighLevel, starter plan. It's enough for a solo loan officer. Start the 14 day trial and don't upgrade before you've sent your first campaign. <a class="inline-link" href="https://www.gohighlevel.com/?fp_ref=neal-ad276c" target="_blank" rel="sponsored noopener">Start your free trial</a>. Affiliate link: I may earn a commission at no extra cost to you.</p></div>
+<h3 class="subhead">One setup job per day</h3>
+<div class="table-wrap"><table><thead><tr><th>Day</th><th>Job</th></tr></thead><tbody><tr><td><strong>Day 1</strong></td><td>Import contacts you have permission to contact. Clean duplicates.</td></tr><tr><td><strong>Day 2</strong></td><td>Build the pipeline stages from Module 4.</td></tr><tr><td><strong>Day 3</strong></td><td>Connect your calendar and booking page.</td></tr><tr><td><strong>Day 4</strong></td><td>Turn on new lead alerts to your phone and email.</td></tr><tr><td><strong>Day 5</strong></td><td>Set appointment reminders.</td></tr><tr><td><strong>Day 6</strong></td><td>Test everything on your own number and email.</td></tr><tr><td><strong>Day 7</strong></td><td>Go live small. One campaign, real people, watch replies.</td></tr></tbody></table></div>
+<div class="prompt"><div class="prompt-head"><span>Copy this prompt · CRM campaign draft</span><button type="button" class="copy-btn" data-copy="prompt-28">Copy</button></div><pre id="prompt-28">Draft a 3 email reactivation campaign for past leads in [city] who asked about [topic] but went quiet. Each email under 90 words, helpful first, one question each, no rate claims, no guilt. Email 3 closes the loop kindly. I&#x27;ll load these into my CRM and stop the sequence on any reply.</pre></div>
+<div class="callout watch"><p class="callout-title">Watch out</p><p>Marketing and follow up only. A CRM isn't your LOS. No borrower documents or SSNs in the CRM, and get proper consent before texting.</p></div>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Start the trial, import 10 contacts you have permission to contact, and build your pipeline stages. Small and live beats perfect and pending.</p></div>
+</div></section>
+<section id="plan"><div class="wrap">
+<p class="snum">Put it together</p>
+<h2>Your 7 day <em>starter plan</em></h2>
+<p class="lead">One small win per day. Check the box, close the guide, get back to work. Miss a day? Pick up where you left off, the plan works in order, not on a deadline.</p>
+<div class="table-wrap"><table><thead><tr><th>Day</th><th>Win</th><th></th></tr></thead><tbody><tr><td><strong>Day 1</strong></td><td>Pick one AI tool and create your free account</td><td><label class="check"><input type="checkbox"> Done</label></td></tr><tr><td><strong>Day 2</strong></td><td>Run the voice trainer and save your style instruction</td><td><label class="check"><input type="checkbox"> Done</label></td></tr><tr><td><strong>Day 3</strong></td><td>Build your first email, text, and voicemail</td><td><label class="check"><input type="checkbox"> Done</label></td></tr><tr><td><strong>Day 4</strong></td><td>Set your pipeline stages and weekly follow up block</td><td><label class="check"><input type="checkbox"> Done</label></td></tr><tr><td><strong>Day 5</strong></td><td>Batch and schedule 3 posts from one idea</td><td><label class="check"><input type="checkbox"> Done</label></td></tr><tr><td><strong>Day 6</strong></td><td>Save your “what happens next” email template</td><td><label class="check"><input type="checkbox"> Done</label></td></tr><tr><td><strong>Day 7</strong></td><td>Start your CRM trial and import 10 contacts</td><td><label class="check"><input type="checkbox"> Done</label></td></tr></tbody></table></div>
+<h3 class="subhead">Prompt index, all 28 by job</h3>
+<div class="table-wrap"><table><thead><tr><th>Job</th><th>Prompts on this page</th></tr></thead><tbody><tr><td><strong>Start</strong></td><td>First test</td></tr><tr><td><strong>Write</strong></td><td>Master template, Voice trainer, Rewrite in my voice</td></tr><tr><td><strong>New lead</strong></td><td>First email, First text, Local answer</td></tr><tr><td><strong>No answer</strong></td><td>Voicemail script, Second touch, Breakup message</td></tr><tr><td><strong>Follow up</strong></td><td>Helpful touch, Past client check in, Realtor partner touch</td></tr><tr><td><strong>Content</strong></td><td>Facebook post, Instagram caption, LinkedIn post</td></tr><tr><td><strong>Video</strong></td><td>30 second video script, Local news post, Comment reply</td></tr><tr><td><strong>Explain</strong></td><td>Loan program, Document request</td></tr><tr><td><strong>Update</strong></td><td>Preapproval next steps, What happens next, Realtor update</td></tr><tr><td><strong>Hard messages</strong></td><td>Tough news email, Refinance check in, Rate question reply</td></tr><tr><td><strong>CRM</strong></td><td>Reactivation campaign draft</td></tr></tbody></table></div>
+<p class="fine">Save the prompts that get replies.</p>
+<div class="callout do"><p class="callout-title">Do this now</p><p>Block 20 minutes tomorrow morning for Day 1. Put it on the calendar right now.</p></div>
+</div></section>
+<section id="quick-intake"><div class="wrap">
+<p class="snum">Your move</p>
+<h2>Ready to <em>set it up?</em></h2>
+<p class="lead">Start small and start today. You only need the first tool to begin, add the other two when the first one's running.</p>
+
+<div class="grid signup-grid">
+  <div class="card signup-card">
+    <p class="eyebrow">Start here</p>
+    <h3>1. GoHighLevel</h3>
+    <p>Your CRM and follow up system. Pipeline, new lead alerts, booking, reminders, and follow up in one place, so nothing lives in your head. The starter plan is enough for a solo loan officer, and there's a 14 day trial. Don't let anyone upsell you before you've sent your first campaign.</p>
+    <p class="signup-cta"><a class="btn btn-primary" href="https://www.gohighlevel.com/?fp_ref=neal-ad276c" target="_blank" rel="sponsored noopener">Start your free trial</a></p>
+    <p class="annual"><a href="https://gohighlevel.com/annual?fp_ref=neal-ad276c" target="_blank" rel="sponsored noopener">Prefer annual billing? Use this link instead.</a></p>
+  </div>
+  <div class="card">
+    <p class="eyebrow">Add later</p>
+    <h3>2. Homebot</h3>
+    <p>Past client home value and equity updates on autopilot, so you're the call they make when they're ready to move or refinance. Add it once your CRM is running.</p>
+  </div>
+  <div class="card">
+    <p class="eyebrow">Add later</p>
+    <h3>3. Manychat</h3>
+    <p>Instagram comment to DM automation. Someone comments GUIDE on your post and Manychat sends the link automatically. That's how guides like this one get delivered.</p>
+  </div>
+</div>
+<p class="disclosure">Some links above are affiliate links. I may earn a commission at no extra cost to you. AI tools like ChatGPT and Claude pay me nothing, I recommend them because they work.</p>
+<ol class="steps">
+<li><strong>Pick one AI tool today.</strong> Claude if writing hurts, ChatGPT if you want everything in one place. Free tier first.</li>
+<li><strong>Do Module 3 this week.</strong> Speed to lead pays you back fastest. Build the three messages and save them.</li>
+<li><strong>Start your CRM trial.</strong> Import 10 contacts, build your pipeline, and let it do the remembering.</li>
+</ol>
+<div class="band"><h2>Questions? <em>Ask me.</em></h2><p>If you're stuck on a prompt or a setup step, I'd rather hear about it than have this guide sit in a browser tab. I'm Neal Pyles, Senior Loan Officer at Lone Star Financing, NMLS #1929617. Call or text 469-734-6352.</p><div class="cta-row" style="justify-content:center"><a class="btn btn-primary" href="https://calendly.com/npyles-lonestarfinancing/15" target="_blank" rel="noopener">Book a 15 min call</a><a class="btn btn-ghost" href="mailto:npyles@lonestarfinancing.com?subject=AI%20guide%20question">Email Neal</a></div></div>
+<p class="fine">Neal Pyles · DFW Senior Mortgage Loan Officer · NealPyles.com</p>
+</div></section>
+</main>
+<footer class="site-footer"><div class="site-container"><div class="site-footer-top"><div><a class="site-brand" href="/"><img src="/assets/texas-home-logo.png" width="58" height="50" alt=""><span>FUNDED BY <b>PYLES</b></span></a><p>Neal Pyles · Senior Loan Officer<br>NMLS #1929617 · Frisco, Texas</p></div><div><p class="site-kicker">Stay connected</p><div class="site-socials"><a href="https://www.instagram.com/nrpyles" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/nealpyles/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.facebook.com/PylesMortgage/" target="_blank" rel="noopener">Facebook ↗</a></div><a class="site-email" href="mailto:npyles@lonestarfinancing.com?subject=Help%20with%20my%20Texas%20mortgage">npyles@lonestarfinancing.com</a></div></div><div class="site-footer-links"><a href="/programs/">All loan programs</a><a href="/compare/">Compare home loans</a><a href="/dscr-calculator/">DSCR calculator</a><a href="/rates/">Rate watch</a><a href="/texas/">Texas communities</a><a href="/experience/">Meet Neal</a><a href="/ai-guide/">AI guide for loan officers</a><a href="https://www.lonestarfinancing.com/" target="_blank" rel="noopener">Lone Star Financing ↗</a><a href="https://www.nmlsconsumeraccess.org/" target="_blank" rel="noopener">NMLS Consumer Access ↗</a></div><p>© 2026 Funded By Pyles. Lone Star Financing, a DBA of Crestmark Lending LLC, NMLS #2789535. Equal Housing Opportunity. All loans subject to credit approval and program eligibility. Calculator results are estimates, not a commitment to lend or a Loan Estimate.</p></div></footer>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "AI for Loan Officers Who Don't Have Time for AI", "description": "A free step by step AI guide for loan officers and realtors: pick your tool, copy and paste prompts, speed to lead, follow up, content, and CRM setup. By Neal Pyles.", "author": {"@type": "Person", "name": "Neal Pyles", "jobTitle": "Senior Loan Officer", "identifier": "NMLS #1929617", "url": "https://nealpyles.com/experience/"}, "publisher": {"@type": "Organization", "name": "Funded By Pyles", "url": "https://nealpyles.com/"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://nealpyles.com/ai-guide/", "image": "https://nealpyles.com/og.jpg"}
+</script>
+<script>
+(function(){
+  function fallback(text, done){
+    var ta=document.createElement('textarea');
+    ta.value=text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); done(true); }catch(e){ done(false); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el=document.getElementById(btn.getAttribute('data-copy'));
+      if(!el) return;
+      var text=el.innerText;
+      function done(ok){
+        btn.textContent=ok?'Copied':'Copy failed';
+        btn.classList.toggle('copied', ok);
+        setTimeout(function(){ btn.textContent='Copy'; btn.classList.remove('copied'); }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){done(true);}, function(){fallback(text, done);});
+      } else { fallback(text, done); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

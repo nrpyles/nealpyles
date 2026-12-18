@@ -40,6 +40,9 @@
 - [Cash deposits vs Bitcoin for a mortgage](https://nealpyles.com/blog/cash-deposits-vs-bitcoin-mortgage/)
 - [DSCR loans for Texas investors](https://nealpyles.com/blog/dscr-loans-texas-investors/)
 
+## For loan officers and realtors
+- [AI guide for loan officers](https://nealpyles.com/ai-guide/): Free step by step AI guide with copy and paste prompts, follow up systems, content, and CRM setup
+
 ## City guides
 - [Frisco mortgage loans (Collin & Denton County)](https://nealpyles.com/frisco/)
 - [McKinney mortgage loans (Collin County)](https://nealpyles.com/mckinney/)
