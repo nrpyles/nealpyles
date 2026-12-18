@@ -41,6 +41,7 @@
 
 ## For loan officers and realtors
 - [AI guide for loan officers](https://nealpyles.com/ai-guide/): Free step by step AI guide with copy and paste prompts, follow up systems, content, and CRM setup
+- [Privacy policy](https://nealpyles.com/privacy/): How guide request and contact information is collected, used, and deleted on request
 
 ## City guides
 - [Frisco mortgage loans (Collin & Denton County)](https://nealpyles.com/frisco/)
