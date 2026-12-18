@@ -228,3 +228,8 @@ button,a,summary{touch-action:manipulation}
 /* CLS stability: reserve scrollbar space, keep images from shifting layout */
 html{scrollbar-gutter:stable}
 img{max-width:100%;height:auto}
+
+/* Lone Star Financing backlinks */
+.site-footer .site-powered-by{margin:0 0 10px;font-size:14px}
+.site-footer .site-powered-by a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+a.lsf-link{text-decoration:underline;text-underline-offset:3px}
