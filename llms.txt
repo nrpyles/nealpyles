@@ -22,6 +22,7 @@
 - [DSCR investor guide and 24 FAQs](https://nealpyles.com/dscr/)
 
 ## Main pages
+- [Links](https://nealpyles.com/links/): Apply, call, book, rates, and social profiles in one mobile page
 - [Home](https://nealpyles.com/)
 - [Live mortgage rates](https://nealpyles.com/#rates)
 - [FAQ](https://nealpyles.com/#faq)
