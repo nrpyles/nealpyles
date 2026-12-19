@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Downloading your AI guide | Neal Pyles</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/assets/site.css"></head>
+<body class="site-page"><main><header class="hero"><div class="wrap">
+<div class="eyebrow">AI for Busy Agents</div><h1>Your guide is <em>downloading</em></h1>
+<p class="lead">If the download doesn't start in a few seconds, tap the button below.</p>
+<p><a id="dl" href="#" style="display:inline-block;padding:16px 22px;border-radius:9px;background:#ff2e88;color:#fff;font:800 18px Inter,sans-serif;text-decoration:none">Download the guide (PDF)</a></p>
+<p class="lead"><a href="/ai-guide/agents/" style="color:var(--site-coral)">Back to the guide page</a></p>
+</div></header></main>
+<script>
+fetch('/ai-guide/agents/guide.b64.txt').then(function(r){return r.text()}).then(function(b64){
+  var bin=atob(b64.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);
+  for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  var url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+  var a=document.getElementById('dl');a.href=url;a.download='ai-for-real-estate-agents-guide.pdf';
+  var auto=document.createElement('a');auto.href=url;auto.download='ai-for-real-estate-agents-guide.pdf';document.body.appendChild(auto);auto.click();
+});
+</script></body></html>
