@@ -3,6 +3,8 @@
   'use strict';
   var hero = document.querySelector('.texas-hero');
   if (!hero) return;
+  // Map/hub panel was removed from the homepage; bail out cleanly if absent.
+  if (!hero.querySelector('.texas-map') || !hero.querySelector('[role="tab"]')) return;
   var tabs = Array.from(hero.querySelectorAll('[role="tab"]'));
   var panels = Array.from(hero.querySelectorAll('[role="tabpanel"]'));
   var pins = Array.from(hero.querySelectorAll('.hub-pin'));
