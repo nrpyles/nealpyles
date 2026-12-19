@@ -42,6 +42,7 @@
 
 ## For loan officers and realtors
 - [AI guide for loan officers](https://nealpyles.com/ai-guide/): Free step by step AI guide with copy and paste prompts, follow up systems, content, and CRM setup
+- [AI guide for realtors](https://nealpyles.com/ai-guide-realtors/): Free step by step AI guide for real estate agents with 28 copy and paste prompts, listing machine, speed to lead, content, and GoHighLevel plus Manychat setup
 - [Privacy policy](https://nealpyles.com/privacy/): How guide request and contact information is collected, used, and deleted on request
 
 ## City guides
