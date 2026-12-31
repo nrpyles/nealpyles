@@ -242,3 +242,34 @@ a.lsf-link{text-decoration:underline;text-underline-offset:3px}
 .rate-local-link a{color:var(--site-coral);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){.site-brand img,.texas-brand .brand-logo img{width:min(220px,58vw)}}
 @media(max-width:420px){.site-brand img,.texas-brand .brand-logo img{width:min(185px,54vw)}}
+
+/* Header search bar with live results dropdown */
+.site-search{position:relative;flex:0 1 auto;min-width:0;margin:0}
+.site-search-input{width:185px;max-width:100%;padding:10px 16px;border:1px solid var(--site-line);border-radius:999px;background:#142235;color:var(--site-cream);font:500 14px/1.4 Inter,Arial,sans-serif;-webkit-appearance:none;appearance:none}
+.site-search-input::placeholder{color:var(--site-muted);opacity:1}
+.site-search-input:focus{border-color:var(--site-coral);outline:none}
+.site-search-input::-webkit-search-cancel-button{display:none}
+.site-search-results{position:absolute;top:calc(100% + 10px);right:0;width:min(350px,88vw);max-height:min(70vh,480px);overflow:auto;background:#101d31;border:1px solid var(--site-line);border-radius:14px;box-shadow:0 22px 44px rgba(0,0,0,.5);padding:6px;z-index:300;text-align:left}
+.site-search-results[hidden]{display:none}
+.site-search-results a.hsr-item{display:block;padding:10px 12px;border-radius:9px;color:var(--site-cream)}
+.site-search-results a.hsr-item:hover,.site-search-results a.hsr-item.hsr-active{background:#1d3049}
+.site-search-results .hsr-title{display:block;font:700 15px/1.35 Inter,Arial,sans-serif;color:var(--site-cream)}
+.site-search-results .hsr-desc{display:block;font:500 13px/1.45 Inter,Arial,sans-serif;color:var(--site-muted);margin-top:2px}
+.site-search-results a.hsr-all{display:block;padding:10px 12px;margin-top:4px;border-top:1px solid var(--site-line);color:var(--site-coral);font:700 13px/1.4 Inter,Arial,sans-serif;letter-spacing:.05em;text-transform:uppercase}
+.site-search-results .hsr-empty{padding:12px;font:500 14px/1.5 Inter,Arial,sans-serif;color:var(--site-muted)}
+@media(max-width:1300px){.site-header .site-search-input{width:150px}}
+@media(max-width:1100px){.site-header nav .site-search{order:-1;width:100%}.site-header nav .site-search-input{width:100%;padding:13px 16px;font-size:16px}.site-header nav .site-search-results{left:0;right:auto;width:100%}}
+/* Homepage header (texas-nav + mobile mmenu) */
+.texas-nav .site-search{align-self:center}
+.texas-nav .site-search-input{width:150px;padding:8px 13px;font-size:13px;background:rgba(20,34,53,.85)}
+@media(max-width:1199px){.texas-nav .site-search-input{width:126px}}
+.mmenu{max-height:100dvh;overflow-y:auto}
+.mmenu .site-search{margin:0 0 14px}
+.mmenu .site-search-input{width:100%;padding:14px 16px;font-size:16px}
+.mmenu .site-search-results{left:0;right:auto;width:100%}
+.mmenu .site-search-results a{font-family:Inter,Arial,sans-serif;border-bottom:0}
+.mmenu .site-search-results a.hsr-all{font-size:13px}
+/* Links page search card */
+.site-search-links{display:block}
+.site-search-links .site-search-input{width:100%;padding:17px 20px;font-size:16px;border-radius:14px}
+.site-search-links .site-search-results{left:0;right:auto;width:100%}
