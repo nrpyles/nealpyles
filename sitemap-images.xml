@@ -145,4 +145,15 @@
       <image:title>Home Loans by Neal, powered by Lone Star Financing</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://nealpyles.com/home-loan-process/</loc>
+    <image:image>
+      <image:loc>https://nealpyles.com/assets/home-loan-process-timeline.svg</image:loc>
+      <image:title>Home loan process timeline: eight steps from application to first payment</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nealpyles.com/assets/home-loan-process-donts.svg</image:loc>
+      <image:title>Six things not to do during your home loan process</image:title>
+    </image:image>
+  </url>
 </urlset>
